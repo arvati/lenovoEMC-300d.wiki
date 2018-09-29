@@ -9,6 +9,7 @@ CONFIG_I2C_SMBUS: i2c-smbus
 CONFIG_ASUS_LAPTOP: asus-laptop    
 CONFIG_ACPI_BUTTON: button    
 CONFIG_INPUT_PCSPKR: pcspkr    
+CONFIG_SENSORS_CORETEMP: coretemp
 
 
 CONFIG_ITCO_WDT: iTCO_vendor_support, iTCO_wdt    
@@ -44,4 +45,9 @@ CONFIG_RTC_DRV_CMOS: rtc-cmos
 CONFIG_RTC_LIB: rtc-lib    
 CONFIG_MICROCODE: microcode    
 CONFIG_MICROCODE_INTEL:    
+CONFIG_THERMAL: thermal_sys      
+CONFIG_THERMAL_STATISTICS:    
+CONFIG_SENSORS_GPIO_FAN: gpio-fan    
+CONFIG_SENSORS_PWM_FAN: pwm-fan    
+CONFIG_ACPI_FAN: fan
 
