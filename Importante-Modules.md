@@ -1,6 +1,6 @@
 Actual Kernel modules to build    
 CONFIG_GPIO_ICH: gpio-ich    
-CONFIG_LPC_ICH: lpc_ich
+CONFIG_LPC_ICH: lpc_ich    
 CONFIG_SENSORS_F71882FG: f71882fg  
 CONFIG_ASUS_LAPTOP: asus-laptop 
 
